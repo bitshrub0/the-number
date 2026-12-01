@@ -1,0 +1,9 @@
+.container {
+    height: 400px;
+    width: 400px;
+    background-color: #000000;
+    border-radius: 8px;
+    place-items: center;
+    position: relative;
+    display: grid;
+}
