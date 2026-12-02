@@ -1,7 +1,8 @@
 let data = {
     number: 0,
     time: Date.now(),
-    precision: 1
+    precision: 1,
+    numMod: 0,
 };
 
 //saving and loading
@@ -14,6 +15,7 @@ function load() {
         let parsed = JSON.parse(savedata)
         data.number = parsed.number || 0
         data.time = Date.now()
+        data.numMod = data.number % 10
     }
 }
 
