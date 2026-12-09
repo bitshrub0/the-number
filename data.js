@@ -3,6 +3,7 @@ let data = {
     time: Date.now(),
     precision: 1,
     numMod: 0,
+    random: Math.random(),
 };
 
 //saving and loading

@@ -10,7 +10,7 @@ const jokes = ["That's Numberwang", "Might be contaminated", "Hi Flame", "NOTE: 
                "\"Number\" - FlamemasterNXF", "I forgot", "This is too many jokes...", "There can never be too many jokes!", "BREAKING NEWS: I dropped my iPhone off a cliff and now it's broken", // 58
                "You can do custom-text links in Discord like this: [text](link)", "Self referencing https://bitshrub0.github.io/the-number/", "Nope", "Wombaticus Platypus", //
                "\"Absolutely riveting\" - waffelz7828", "I get bored... jokes are hard to come up with", "This is a metajoke, it is the 61st joke and a metametajoke about a metajoke about being meta.",
-               "What has 99 keys but cannot open a single door?", "Did you know 'sned' means to cut or trim?", "Lambda calculus my beloved"] // it's joke time people - 64 jokes so far
+               "What has 99 keys but cannot open a single door?", "Did you know 'sned' means to cut or trim?", "Lambda calculus my beloved", `${data.random}`, `Unix time ${data.time}`] // it's joke time people - 66 jokes so far
 //get random integer
 function ranInt(max) {
   return Math.floor(Math.random() * max);
