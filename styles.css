@@ -7,3 +7,20 @@
     position: relative;
     display: grid;
 }
+
+#news-container {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+  transform: translateX(-2512px);
+  height: 25px; /* Give it an explicit height so it doesn't collapse to 0px */
+}
+
+#news {
+  font-family: "Deja Vu Sans Mono", 'Lucida Sans Unicode', monospace;
+  font-size: 12px;
+  font-weight: bolder;
+  display: inline-block;
+  white-space: nowrap;
+}

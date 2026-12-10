@@ -1,3 +1,41 @@
+load()
+function updateComments() {
+    let loop = display.times.length - 1
+    let comment = "test"
+    while (loop >= 0) {
+        if (display.times[loop] <= data.number) {
+            comment = display.comments[loop]
+            break
+        }
+    loop--
+    }
+    return comment
+}
+function updateText() {
+    document.getElementById("number").innerText = `${format(data.number, data.precision)}`
+    document.getElementById("timeWasted").innerText = `${formatTime(data.number, 2)}`
+    if (data.numMod < 0.25) {
+        let jokeVal = jokes[ranInt(jokes.length)] // jokes!
+        let jokeVal2 = jokes[ranInt2(jokes.length)] // more jokes!
+        document.getElementById("joke1").innerText = `The Number: ${jokeVal}`
+        document.getElementById("joke2").innerText = `${jokeVal2}`
+    }
+    // comments bit
+    let loop = display.times.length - 1
+    let comment = "Welcome!"
+    while (loop >= 0) {
+        if (display.times[loop] <= data.number) {
+            comment = display.comments[loop]
+            break
+        }
+    loop--
+    }
+    document.getElementById("comment1").innerText = `${comment}`
+    // news ticker font
+    const newsEl = document.getElementById('news')
+    newsEl.style.setProperty('font-family', '"DejaVu Sans Mono", "Lucida Sans Unicode", monospace', 'important')
+}
+
 function mainLoop() {
     let diff = (Math.floor(Date.now() - data.time))/1000
     data.number += diff
