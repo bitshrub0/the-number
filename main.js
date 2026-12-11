@@ -14,10 +14,10 @@ function updateComments() {
 function updateText() {
     document.getElementById("number").innerText = `${format(data.number, data.precision)}`
     document.getElementById("timeWasted").innerText = `${formatTime(data.number, 2)}`
+    document.getElementById("title").innerText = `The ${data.number.toFixed(0)} Number`
     if (data.numMod < 0.25) {
         let jokeVal = jokes[ranInt(jokes.length)] // jokes!
         let jokeVal2 = jokes[ranInt2(jokes.length)] // more jokes!
-        document.getElementById("joke1").innerText = `The Number: ${jokeVal}`
         document.getElementById("joke2").innerText = `${jokeVal2}`
     }
     // comments bit

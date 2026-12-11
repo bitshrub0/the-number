@@ -19,7 +19,17 @@ function updateNewsArray() {
     ["The answer is 6122118","true","a15"],
     ["(ﾉ˵•̀ ᴗ -˵)ﾉ*:・ﾟ✧","true","a16"],
     ["This message had a 1/200 chance of appearing, if you see this tell me in Meta Studio", (Math.random > 0.9) ,"a17"],
-    ["","true","a18"],
+    ["In my opinion there are too many bushes and not enough shrubs","true","a18"],
+    ["Randomosity!! It's good for you AND it annoys other people!","true","a19"],
+    ["while (true) {alert(`AAAAAAA!!!`)};","true","a20"],
+    ["Support bitshrub0","true","a21"],
+    ["Onions...","true","a22"],
+    ["Friendship (with beaver)","true","a23"],
+    ["Please email alt6300402@gmail.com if you have any complaints","true","a24"],
+    ["If the AI has actually proved the Riemann Hypothesis I'm going to throw a fit","true","a25"],
+    ["a26","true","a26"],
+    ["#freefrench","true","a27"],
+    ["\"Oh no, I collapsed again. Ah well\"","true","a28"],
   ]
 }
 
