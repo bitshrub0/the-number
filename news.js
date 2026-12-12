@@ -30,6 +30,11 @@ function updateNewsArray() {
     ["a26","true","a26"],
     ["#freefrench","true","a27"],
     ["\"Oh no, I collapsed again. Ah well\"","true","a28"],
+    ["Just throw yourself at the ground and miss!","true","a29"],
+    ["I am Plotting... Ehehehehehehehehehehehe...","true","a30"],
+    ["I am auctioning this news message, the first person to ping me on discord gets to choose what it says (within reason)","true","a31"],
+    ["\"Number\" - FlamemasterNXF","true","a32"],
+    ["*manipulates timeline* This news ticker was born on Saturday 24th April, 2007.","true","a33"]
   ]
 }
 
