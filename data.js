@@ -13,7 +13,9 @@ function save(){
 
 function load() {
     let savedata = JSON.parse(localStorage.getItem('bitshrubNumber'))
-    data = savedata
+    if (savedata !== null) {
+        data = savedata
+    }
     display = getDisplay()
     window.addEventListener("DOMContentLoaded", () => {
         goNews();
