@@ -1,0 +1,55 @@
+@font-face {
+  font-family: 'Silkscreen';
+  src: url('./assets/fonts/Silkscreen-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+.container {
+    height: 512px;
+    width: relative;
+    background-color: #ffffff;
+    font-family: 'Silkscreen', monospace;
+    font-smooth: never;
+    -webkit-font-smoothing: none; /* Keeps pixel edges razor-sharp */
+    border-radius: 8px;
+    place-items: center;
+    position: relative;
+    display: grid;
+    place-items: center;
+}
+
+#settings-container {
+  height: 50px;
+  width: relative;
+  background-color: #ffffff;
+  font-family: 'Silkscreen', monospace;
+  font-smooth: never;
+  -webkit-font-smoothing: none;
+  border-radius: 8px;
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  justify-content: center; /* Centers everything vertically */
+  align-items: center;     /* Centers everything horizontally */
+  gap: 12px;               /* Even spacing between heading and buttons */
+}
+
+
+
+#news-container {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+  transform: translateX(-2512px);
+  height: 25px; /* Give it an explicit height so it doesn't collapse to 0px */
+}
+
+#news {
+  font-family: 'DejaVu Sans Mono', 'Silkscreen', 'Lucida Sans Unicode', monospace;
+  font-size: 12px;
+  font-weight: bolder;
+  display: inline-block;
+  white-space: nowrap;
+}

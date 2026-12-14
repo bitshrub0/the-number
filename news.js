@@ -17,8 +17,8 @@ function updateNewsArray() {
     ["You have 10^^^eee1190 new notifications.","true","a13"],
     ["This news ticker was born on Thursday, 10th December, 2026.","true","a14"],
     ["The answer is 6122118","true","a15"],
-    ["(ﾉ˵•̀ ᴗ -˵)ﾉ*:・ﾟ✧","true","a16"],
-    ["This message had a 1/330 chance of appearing!", (Math.random > 0.9) ,"a17"],
+    [`(ﾉ˵•̀ ᴗ -˵)ﾉ*:・ﾟ✧`,"true","a16"],
+    [`This message had a 1/${35 * 10} chance of appearing!`, (Math.random > 0.9) ,"a17"],
     ["In my opinion there are too many bushes and not enough shrubs","true","a18"],
     ["Randomosity!! It's good for you AND it annoys other people!","true","a19"],
     ["while (true) {alert(`AAAAAAA!!!`)};","true","a20"],
@@ -32,9 +32,26 @@ function updateNewsArray() {
     ["I need to know the answers!","true","a28"],
     ["STOP ITTTTT","true","a29"],
     ["I am Plotting... Ehehehehehehehehehehehe...","true","a30"],
-    ["","true","a31"],
+    ["Mmmm, purples","true","a31"],
     ["\"Number\" - FlamemasterNXF","true","a32"],
-    ["*manipulates timeline* This news ticker was born on Saturday 24th April, 2007.","true","a33"]
+    ["*manipulates timeline* This news ticker was born on Saturday 24th April, 2007.","true","a33"],
+    ["Shopping list: 1. Kelp 2. America 3. Hang tree 4. Desperation 5. Air 6. The Second Gate 7. The shopping list","true","a34"],
+    ["How dare you look into my code! Have at thee!","false","a35"],
+    [`${Math.random().toFixed(5)}`,"true","a36"],
+    [`Semicolons;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;`,"true","a37"],
+    [`${Math.floor(Math.random() * 2147483648)} breaks the game`,"true","a38"],
+    [`Me when I type in 2147483648-`,"true","a39"],
+    [`頑張って！！`,"true","a40"],
+    [`You have activated enough PhysONGs to create an unlimited multiplicity of universes replicating through hyperinflation at a rate that accelerates itself, with each universe I WAS JOKING.`,"true","a41"],
+    [`*** Slaying idly ***`,"true","a42"],
+    [`Did you konw taht eevn if all lretets expect the frist and lsat are jbleumd, it's uuslaly slitl rlbadeae?`,"true","a43"],
+    [`If I was transmitting silly words down the radio to interrupt news bulletins I would be happy`,"true","a44"],
+    [`9+3i+7j+4k = Big`,"true","a45"],
+    [`stupid rotated frigging squares`,"true","a46"],
+    [`sdrawkcab stiucsib stae`,"true","a47"],
+    [`eats biscuits backwards backwards`,"true","a48"],
+    [`eats biscuits forwards`,"true","a49"],
+    [`This was made 84.1% in JS, 12.7% in HTML, and 3.2% in CSS, as of v1.3.`,"true","a50"],
   ]
 }
 
@@ -78,7 +95,7 @@ if(!s)return
       //distance to travel is s.parentElement.clientWidth + s.clientWidth + parent padding
       //we want to travel at rate pixels per second so we need to travel for (distance / rate) seconds
       let dist = s.parentElement.clientWidth + s.clientWidth + 20; //20 is div_container padding
-      let rate = 250; //change this value to change the scroll speed
+      let rate = 210; //change this value to change the scroll speed
       let transformDuration = Math.max(dist / rate, 2);
 
       //set the transition duration

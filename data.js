@@ -33,6 +33,7 @@ function exportSave(){
     exportedDataText.setSelectionRange(0, 99999);
     document.execCommand("copy");
     document.body.removeChild(exportedDataText);
+    alert(`Copied to clipboard!`);
 }
 function importSave(){
     let importedData = prompt("Paste your save data here!")
