@@ -39,6 +39,12 @@
   justify-content: center; 
   align-items: center; 
 }
+
+#navContainer h2 {
+  flex-basis: 100%;
+  margin: 0;
+}
+
 .mainText {
   font-family: 'Lucida Sans Unicode', monospace;
   text-align: center;
