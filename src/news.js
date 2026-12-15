@@ -52,6 +52,7 @@ function updateNewsArray() {
     [`eats biscuits backwards backwards`,"true","a48"],
     [`eats biscuits forwards`,"true","a49"],
     [`This was made 84.1% in JS, 12.7% in HTML, and 3.2% in CSS, as of v1.3.`,"true","a50"],
+    ["CSS being weird and funky","true","a51"],
   ]
 }
 

@@ -13,7 +13,6 @@ function updateComments() {
 }
 // display stuff
 function updateText() {
-    document.getElementById("settings-container").style.display = "flex"
     document.getElementById("number").innerText = `${format(data.number, data.precision)}`
     document.getElementById("timeWasted").innerText = `${formatTime(data.number, 2)}`
     document.getElementById("title").innerText = `The ${data.number.toFixed(0)} Number`

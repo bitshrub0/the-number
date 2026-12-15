@@ -1,10 +1,17 @@
-let data = {
-    number: 0,
-    time: Date.now(),
-    precision: 1,
-    numMod: 0,
-    random: Math.random(),
-};
+function getData() {
+    return {
+        number: 0,
+        time: Date.now(),
+        precision: 1,
+        numMod: 0,
+        random: Math.random(),
+        nav: {
+            current: "number",
+        }
+    }
+}
+
+let data = getData()
 
 // saving and loading
 function save(){
@@ -14,7 +21,8 @@ function save(){
 function load() {
     let savedata = JSON.parse(localStorage.getItem('bitshrubNumber'))
     if (savedata !== null) {
-        data = savedata
+        Object.assign(data, savedata)
+        if (!data.nav) data.nav = { current: "number" }
     }
     display = getDisplay()
     window.addEventListener("DOMContentLoaded", () => {
@@ -37,15 +45,19 @@ function exportSave(){
 }
 function importSave(){
     let importedData = prompt("Paste your save data here!")
-    data = Object.assign(getDefaultObject(), JSON.parse(atob(importedData)))
+    data = Object.assign(getData(), JSON.parse(atob(importedData)))
     save()
     location.reload()
 }
 
 // hard reset
 function hardReset(){
-    window.localStorage.removeItem('bitshrubNumber')
-    location.reload()
+    let check = confirm("Are you sure you want to delete your data and reset progress?")
+    if (check) {
+        data = getData()
+        window.localStorage.removeItem('bitshrubNumber')
+        location.reload()
+    }
 }
 
 window.setInterval(function(){
