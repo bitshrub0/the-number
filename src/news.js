@@ -51,8 +51,12 @@ function updateNewsArray() {
     [`sdrawkcab stiucsib stae`,"true","a47"],
     [`eats biscuits backwards backwards`,"true","a48"],
     [`eats biscuits forwards`,"true","a49"],
-    [`This was made 84.1% in JS, 12.7% in HTML, and 3.2% in CSS, as of v1.3.`,"true","a50"],
+    [`This was made 76.3% in JS, 14.7% in HTML, and 9% in CSS, as of v1.4.`,"true","a50"],
     ["CSS being weird and funky","true","a51"],
+    ["So this is war...","true","a52"],
+    ["Be sure to suggest ideas in the Suggestion Box!","true","a53"],
+    ["Bujwuffle","true","a54"],
+    ["Why is this so complicated?!","true","a55"],
   ]
 }
 
@@ -96,7 +100,7 @@ if(!s)return
       //distance to travel is s.parentElement.clientWidth + s.clientWidth + parent padding
       //we want to travel at rate pixels per second so we need to travel for (distance / rate) seconds
       let dist = s.parentElement.clientWidth + s.clientWidth + 20; //20 is div_container padding
-      let rate = 210; //change this value to change the scroll speed
+      let rate = 150; //change this value to change the scroll speed
       let transformDuration = Math.max(dist / rate, 2);
 
       //set the transition duration

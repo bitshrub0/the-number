@@ -6,6 +6,8 @@
         <script defer src="src/main.js"></script>
         <script defer src="src/news.js"></script>
         <script defer src="src/jokes.js"></script>
+        <script defer src="src/tabs.js"></script>
+        <script defer src="src/suggestions.js"></script>
         <title id="title">The Number</title>
         <link rel="stylesheet" href="styles/styles.css">
         <link rel="icon" href="shrub.png" type="image/x-icon" sizes="12x12">
@@ -17,11 +19,12 @@
         <div class="container" id="navContainer">
             <button class="tabButton" id="numberNav" onclick="switchTab('number')" style="background-color: lightskyblue; border-color: blue;">Number</button>
             <button class="tabButton" id="settingsNav" onclick="switchTab('settings')" style="background-color: lightgray; border-color: gray;">Settings</button>
+            <button class="tabButton" id="settingsNav" onclick="switchTab('suggestion')" style="background-color: lightgreen; border-color: green;">Suggestion Box</button>
         </div>
         <div class="container" id="numberPage">
             <h2 style="font-family: 'Silkscreen', monospace; transform: scaleY(1.5); margin-top: 2rem; font-size: 1.2rem; color: rgb(2, 21, 58);">Prepare to wait!</h2>
             <div class="mainText" id="number" style="font-family: 'Silkscreen', 'DejaVu Sans Mono', 'Lucida Sans Unicode', monospace; margin-top: 2rem; margin-bottom: 2rem; font-size: 2rem; color: black;">0.00</div>
-            <div class="mainText" id="descText1" style="margin-top: 1rem; font-size: 1rem; color: rgb(0, 79, 28);">This number increases by 1/s, you may have to wait a while! - v1.3</div>
+            <div class="mainText" id="descText1" style="margin-top: 1rem; font-size: 1rem; color: rgb(0, 79, 28);">This number increases by 1/s, you may have to wait a while! - v1.4</div>
             <div class="mainText" id="descText2" style="margin-top: 1.2rem; font-size: 1.2rem; color: rgb(0, 71, 79);">You have been waiting for</div>
             <div class="mainText" id="timeWasted" style="font-family: 'Silkscreen', monospace; margin-top: 1.5rem; font-size: 2rem; color: black;">Some Time</div>
             <div class="mainText" id="comment1" style="margin-top: 2rem; font-size: 0.8rem; color: rgb(0, 3, 79);">This is certainly a time.</div>
@@ -35,6 +38,10 @@
             <button class="settingsButton" id="exportButton" onclick="exportSave()">Export Save</button>
             <button class="settingsButton" id="hardReset" onclick="hardReset()" style="border-color: red; background-color: #333; color: white;">Hard Reset</button>
         </div>
-        <script defer src="src/tabs.js"></script>
+        <div class="container" id="suggestionPage" style="display: none">
+            <h2 class="mainText" style="font-family: 'Silkscreen', monospace; margin: 2rem; font-size: 1.3rem; color: rgb(4, 100, 66); flex-basis: 100%;">----- Suggestion Box -----</h2>
+            <div class="mainText" style="font-family: 'DejaVu Sans Mono', 'Lucida Sans Unicode' monospace; margin: 1.3rem; font-size: 1rem; color: rgb(4, 120, 86); flex-basis: 100%;">Customer feedback: feel free to suggest ideas for updates! :D <br>*Still in testing, may not be fully functional yet.</h2>
+            <button id="suggestButton" onclick="suggest()">Suggest an idea!</button>
+        </div>
     </body>
 </html>

@@ -84,3 +84,18 @@
   border-color: #aa00ff;
   background-color: #1f14;
 }
+
+#suggestionPage {
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+}
+
+#suggestButton {
+  border-radius: 5px;
+  border-color: teal;
+  background-color: lightcyan;
+  font-family: 'Silkscreen', 'DejaVu Sans Mono', 'Lucida Sans Unicode', monospace;
+  display: block;
+  margin: 48px auto 0;
+}

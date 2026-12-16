@@ -7,7 +7,7 @@ function getData() {
         random: Math.random(),
         nav: {
             current: "number",
-        }
+        },
     }
 }
 
@@ -27,7 +27,10 @@ function load() {
     display = getDisplay()
     window.addEventListener("DOMContentLoaded", () => {
         goNews();
-    });
+    })
+    window.addEventListener("DOMContentLoaded", () => {
+        loadList();
+    })
 }
 
 // exporting/importing
