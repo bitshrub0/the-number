@@ -45,6 +45,7 @@ async function appendItem(newItem) {
 }
 
 function suggest() {
+    loadList()
     newSuggest = prompt("Enter your idea here!")
     if (newSuggest) {
         appendItem(newSuggest)
