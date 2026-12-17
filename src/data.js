@@ -28,9 +28,6 @@ function load() {
     window.addEventListener("DOMContentLoaded", () => {
         goNews();
     })
-    window.addEventListener("DOMContentLoaded", () => {
-        loadList();
-    })
 }
 
 // exporting/importing
