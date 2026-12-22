@@ -25,7 +25,7 @@ function updateNewsArray() {
     ["Support bitshrub0","true","a21"],
     ["Onions...","true","a22"],
     ["Friendship (with beaver)","true","a23"],
-    ["Please email stopemailingme@gmail.com if you have any complaints","true","a24"],
+    ["If you have any complaints please chuck them in the suggestion box, I will read them there","true","a24"],
     ["If the AI has actually proved the Riemann Hypothesis I'm going to throw a fit","true","a25"],
     ["a26","true","a26"],
     ["#freefrench","true","a27"],
